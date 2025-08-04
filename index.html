@@ -1,0 +1,85 @@
+ <!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <link rel="shortcut icon" href="./img/AinShamsUniv.png" type="image/x-icon">
+    <title>تسجيل الدخول - جامعة عين شمس</title>
+    <link rel="stylesheet" href="./Css/all.min.css">
+    <link rel="stylesheet" href="./Css/bootstrap.min.css">
+    <link rel="stylesheet" href="./Css/style.css">
+    
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-secondary">
+        <div class="container-fluid">
+          <a class="navbar-brand text-white" href="#">UMS</a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+              
+                <li class="nav-item"><a class="nav-link text-white" href="#">مراكز الجامعة والكليات</a></li>
+                <li class="nav-item"><a class="nav-link text-white" href="#">خدمات الكليات</a></li>
+                <li class="nav-item"><a class="nav-link text-white" href="#">أعضاء هيئة التدريس والموظفين</a></li>
+                <li class="nav-item"><a class="nav-link text-white" href="#">الدراسات العليا</a></li>
+                <li class="nav-item"><a class="nav-link text-white" href="#">التسجيل المركزى</a></li>
+                <li class="nav-item"><a class="nav-link text-white" href="#">الأخبار</a></li>
+                <li class="nav-item"><a class="nav-link text-white" href="#">من نحن</a></li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+      <form action="page.html" method="get" target="_blank">
+      <div class="text-center mb-3 mt-3 fs-3">
+        <label for="faculty"> الكلية </label>
+            <select id="faculty" class="form-control" required>
+                <option selected disabled></option>
+                <option>كلية التجارة</option>
+                <option>كلية الحقوق</option>
+                <option>كلية الهندسة</option>
+                <option>كلية الحاسبات والمعلومات</option>
+                <option>كلية الطب</option>
+                <option>كلية الصيدلة</option>
+                <option>كلية الآداب</option>
+                <option>كلية العلوم</option>
+                <option>كلية التربية</option>
+                <option>كلية التمريض</option>
+                <option>كلية الزراعة</option>
+                <option>كلية البنات</option>
+                <option>كلية الألسن</option>
+                <option>كلية طب الأسنان</option>
+                <option>معهد الدراسات العليا للطفولة</option>
+                <option>معهد البيئة</option>
+            </select>
+      </div>
+      
+
+            <!-- ✅ اسم المستخدم -->
+             <div class="text-center mb-2 mt-3 fs-3">
+                 <label for="username">اسم المستخدم</label>
+                <input type="text" id="username" autocomplete="off" class="form-control" required>
+            </div>
+           
+        
+            <!-- ✅ كلمة المرور -->
+             <div class="text-center mb-2 mt-3 fs-3">
+                <label for="password">كلمة المرور</label>
+                <input type="password" id="password" class="form-control" required>
+             </div>
+           
+
+            <!-- ✅ زر الدخول -->
+             <div class="text-center mb-2 mt-3 fs-3">
+                <button type="submit" class="btn btn-outline-info">تسجيل الدخول</button>
+             </div>
+           
+    </div>
+
+</form>  
+
+    
+    
+<script src="./Js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
